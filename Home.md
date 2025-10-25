@@ -26,7 +26,7 @@ These students often feel isolated in their apartments and seek low barrier oppo
 
 ### 2. Refining User Focus
 
-- **[Refinement](Iteration1/Refine_Proposal.md)**:
+- **[[Refinement]]**:
   - Identified two key groups:
     1. **Food Sharers & Socializers**
     2. **Healthy Eating Learners**
@@ -35,7 +35,7 @@ These students often feel isolated in their apartments and seek low barrier oppo
 
 ### 3. Early Interviews and Insights
 
-* **[Interview Analysis](Iteration1/Interview_Analysis.md)**:
+* **[[Interview Analysis]]**:
   - **Food as a social gateway**: cooking together reduces loneliness and builds friendships faster than dining out.
   - **Cultural exchange**: pride in sharing recipes; curiosity in learning others' food traditions.
   - **Peer influence**: demonstrations inspire healthier eating.
@@ -48,7 +48,7 @@ These students often feel isolated in their apartments and seek low barrier oppo
 
 ### 4. Iteration 2: Focus on Student Kitchens
 
-- **[Further Interviews and Observations](Iteration2/Interview_and_Observation_Findings.md)**:
+- **[[Further Interviews and Observations]]**:
   - **Kitchen as a social blind spot**: rarely used, avoided due to uncertainty and awkwardness.
   - **Isolation**: particularly strong among studio residents.
   - **Preference for small groups**: overcrowding reduces comfort.
@@ -61,7 +61,7 @@ These students often feel isolated in their apartments and seek low barrier oppo
 
 ### 5. Prototype Development
 
-* **[Prototype](Iteration2/prototype.md)**:
+* **[[Prototype]]**:
   Focus on **making kitchens more social, engaging, and accessible**.
   **Core Features:**
   - **Homepage**: weekly events, cuisine categories, ticket based entry

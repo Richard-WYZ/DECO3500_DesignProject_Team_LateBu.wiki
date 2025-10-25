@@ -16,7 +16,7 @@ These students often feel isolated in their apartments and seek low barrier oppo
 
 ### 1. Initial Proposal and Tutor Feedback
 
-- **[Design Proposal](./Design_Proposal)**:
+- **[[Design Proposal]]**:
   Tutor feedback identified key gaps:
   - **Definition**: “Healthy food” was unclear; success metrics undefined.
   - **Clarity**: Engagement and outcomes lacked measurable indicators.

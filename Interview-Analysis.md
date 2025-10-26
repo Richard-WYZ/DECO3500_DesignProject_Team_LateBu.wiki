@@ -41,4 +41,4 @@
 - **A way to feel included quickly** (especially for newcomers who may feel isolated).
 - **Balance of convenience & fun** (not too much effort, but still engaging).
 
-Back to [[Home]]
+Back to **[[Home]]**

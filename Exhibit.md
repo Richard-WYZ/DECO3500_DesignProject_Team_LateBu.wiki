@@ -20,7 +20,7 @@ Our goal for this stage was to:
 To complement the digital presentation, we designed a poster.  
 The poster visually summarized the system’s concept, motivation, and design process, serving as an engaging introduction during the exhibition.
 
-<img src="Exhibit/3500_poster.svg" width="600">
+<img src="https://github.com/Richard-WYZ/DECO3500_DesignProject_Team_LateBu/blob/main/Documentation/prototype_evaluation/Exhibit/3500_poster.svg" width="600">
 
 **Poster Highlights:**
 
@@ -34,7 +34,7 @@ The poster played a central role in capturing attention during the exhibit, quic
 
 To effectively communicate the project concept, we created an introductory website serving as a promotional and explanatory platform.
 
-<img src="Exhibit/introwebsite.png" width="600">
+<img src="https://github.com/Richard-WYZ/DECO3500_DesignProject_Team_LateBu/blob/main/Documentation/prototype_evaluation/Exhibit/introwebsite.png" width="600">
 
 The website presented:
 
@@ -52,16 +52,16 @@ This preparation ensured that visitors could explore the idea even before intera
 During the exhibit, the entire team actively participated in:
 
 * **Setting up the prototype display**, combining the prototype screen, printed ticket function, and intro website.
-<img src="Exhibit/image0.jpg" width="600">
+    <img src="https://github.com/Richard-WYZ/DECO3500_DesignProject_Team_LateBu/blob/main/Documentation/prototype_evaluation/Exhibit/image0.jpg" width="600">
 * **Delivering live demonstrations**, showing how users can book, cook, and print souvenirs.
 * **Engaging in discussions** with peers and visitors to explain the design goals and research background.
 * **Answering Q&A sessions** from tutors and other participants, emphasizing the social design and iterative development process.
 
-<img src="Exhibit/image1.jpg" width="600">
+<img src="https://github.com/Richard-WYZ/DECO3500_DesignProject_Team_LateBu/blob/main/Documentation/prototype_evaluation/Exhibit/image1.jpg" width="600">
 
 The interactive setup attracted attention and encouraged participants to try the system themselves, simulating the experience of a shared cooking event.
 
-<img src="Exhibit/group_photo.jpg" width="600">
+<img src="https://github.com/Richard-WYZ/DECO3500_DesignProject_Team_LateBu/blob/main/Documentation/prototype_evaluation/Exhibit/group_photo.jpg" width="600">
 
 ---
 

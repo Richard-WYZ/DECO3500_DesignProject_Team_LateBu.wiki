@@ -169,4 +169,10 @@ Through continuous iteration and testing, NutriMate became not only a **social s
 
 ## Conclusion  
 
-By integrating social computing principles, interactions, and cultural inclusivity, NutriMate turns shared kitchens into living social spaces, encouraging students not just to eat together, but to **belong together**.  
+By integrating social computing principles, interactions, and cultural inclusivity, NutriMate turns shared kitchens into living social spaces, encouraging students not just to eat together, but to **belong together**.
+
+---
+
+## References
+
+- Loke, L. & Matthews, B. (2020). *Design for Location: Locating Design through Places, Practices and Pedagogies.*

@@ -175,4 +175,4 @@ By integrating social computing principles, interactions, and cultural inclusivi
 
 ## References
 
-- Loke, L. & Matthews, B. (2020). *Design for Location: Locating Design through Places, Practices and Pedagogies.*
+1. Loke, L. & Matthews, B. (2020). *Design for Location: Locating Design through Places, Practices and Pedagogies.*

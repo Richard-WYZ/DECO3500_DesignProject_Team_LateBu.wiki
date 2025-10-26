@@ -22,4 +22,4 @@
 - Structured process — Students prefer events with clear schedules, structured steps, and reasonable group sizes.
 - Sustained motivation — Students expect printed tickets, points redemption, or outcome visualization (e.g., printed illustrations) to create a sense of achievement and motivation.
 
-Back to [[Home]]
+Back to **[[Home]]**

@@ -21,6 +21,7 @@
 - Other Materials
   - [Detailed Design Process](https://github.com/Richard-WYZ/DECO3500_DesignProject_Team_LateBu/wiki/Design-Process-Overview)
   - [Ethical Considerations](https://github.com/Richard-WYZ/DECO3500_DesignProject_Team_LateBu/wiki/Ethical-Consideration)  
+  - [Github Repo](https://github.com/Richard-WYZ/DECO3500_DesignProject_Team_LateBu)  
 
 ---
 

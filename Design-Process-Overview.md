@@ -134,9 +134,11 @@ At [exhibition](https://github.com/Richard-WYZ/DECO3500_DesignProject_Team_LateB
 
 **Result:** Iterative refinements created a smoother digital–physical transition and enhanced comfort for small-group participation.  
 
+See also > **[Future Plan](https://github.com/Richard-WYZ/DECO3500_DesignProject_Team_LateBu/wiki/Future-Plan)**
+
 ---
 
-## [Reflection](../Documentation/prototype_evaluation/Future_Plan.md)  
+## Reflection
 
 Applying the **Design for Location framework** helped keep our design contextually grounded:  
 - **Foundation:** revealed the social and environmental barriers to kitchen use.  

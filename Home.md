@@ -89,7 +89,7 @@ These students often feel isolated in their apartments and seek low barrier oppo
   - **Motivators**:
     - Healthy eating with shared learning
     - Incentives like tickets and small rewards
-- **[Needs & Pain Points Analysis](Iteration2/User_Needs_Pain_Point_Expectations.md)**:
+- **[[Needs & Pain Points Analysis]]**:
   Reconfirmed students want kitchens to become **social, manageable, and rewarding**.
 
 ### 5. Prototype Development

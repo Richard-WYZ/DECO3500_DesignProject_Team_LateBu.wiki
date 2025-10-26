@@ -30,4 +30,4 @@ The team responsibilities:
 Our biggest question right now: **How do we make the social aspect strong enough?**
 We're exploring ways to encourage students not only to share recipes online, but also to actually **meet offline, cook together, and build a real community around healthy eating**.
 
-Back to [[Home]]
+Back to **[[Home]]**
